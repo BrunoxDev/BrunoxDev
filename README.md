@@ -6,7 +6,7 @@ Na sala de aula, trabalho com **Arduino e ESP32 programados em C++** e **Micro:b
 
 Como desenvolvedor, crio aplicações **Front-end, Back-end e Mobile com Flutter e PHP**. Sou bacharel em Ciência da Computação pela UNINOVE e pós-graduado em Robótica Educacional pela Anhanguera.
 
-Em 2027, leciono em quatro escolas — incluindo componentes técnicos estaduais de **Front-end, Back-end, Inteligência Artificial, Metodologias Ágeis e Multiplataforma** — e inicio a graduação em **Engenharia Mecatrônica na UNICID**.
+Em 2027, sigo lecionando tecnologia e robótica em escolas de Guarulhos/SP — incluindo componentes técnicos de **Front-end, Back-end, Inteligência Artificial, Metodologias Ágeis e Multiplataforma** — e inicio a graduação em **Engenharia Mecatrônica na UNICID**.
 
 ## 🛠️ Tecnologias que uso
 
@@ -36,9 +36,9 @@ Em 2027, leciono em quatro escolas — incluindo componentes técnicos estaduais
 - 🤖 [**ArduinoProjects**](https://github.com/BrunoxDev/ArduinoProjects) — projetos de eletrônica e robótica com Arduino.
 - 🎓 [**aulas-ti**](https://github.com/BrunoxDev/aulas-ti) — materiais e códigos das minhas aulas de tecnologia.
 
-## 🎓 Ensino em 2027
+## 🎓 Ensino
 
-Neste ano, organizo aqui no GitHub os materiais das minhas aulas, **separados por escola** (CLIP, Colégio Continental/Montanha Encantada e as duas escolas estaduais) e, dentro de cada escola, por componente:
+Professor de tecnologia e robótica em escolas de Guarulhos/SP, da Educação Infantil ao Ensino Médio e técnico. Aqui no GitHub organizo materiais e códigos das minhas aulas por componente:
 
 - 🌐 Front-end · 🖥️ Back-end · 🤖 Inteligência Artificial
 - 🔄 Metodologias Ágeis · 📱 Multiplataforma
