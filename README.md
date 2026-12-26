@@ -6,7 +6,7 @@ Na sala de aula, trabalho com **Arduino e ESP32 programados em C++** e **Micro:b
 
 Como desenvolvedor, crio aplicações **Front-end, Back-end e Mobile com Flutter e PHP**. Sou bacharel em Ciência da Computação pela UNINOVE e pós-graduado em Robótica Educacional pela Anhanguera.
 
-Em 2027, sigo lecionando tecnologia e robótica em escolas de Guarulhos/SP — incluindo componentes técnicos de **Front-end, Back-end, Inteligência Artificial, Metodologias Ágeis e Multiplataforma** — e inicio a graduação em **Engenharia Mecatrônica na UNICID**.
+Sigo lecionando tecnologia e robótica em Guarulhos/SP e cursando **Engenharia Mecatrônica**.
 
 ## 🛠️ Tecnologias que uso
 
